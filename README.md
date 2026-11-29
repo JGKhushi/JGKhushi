@@ -10,7 +10,7 @@
 
 - 😇 Love to meet new mindsets and engage in meaningful conversations with interesting people.😉Connect for sharing new ideas, skills and knowledge!:)))
 
-- 💬 Ask me about **MERN technologies , JAVA .**
+- 💬 Ask me about **DATA SCIENCE , MERN technologies , JAVA .**
 
 - 📫 How to reach me **khushinema22@gmail.com**
 
